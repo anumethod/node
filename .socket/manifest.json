@@ -1,0 +1,27 @@
+{
+  "patches": {
+    "pkg:npm/koa@2.13.1": {
+      "uuid": "15b7af23-8d69-46eb-ae13-41f1fafbadd0",
+      "exportedAt": "Fri, 30 Jan 2026 16:27:10 GMT",
+      "files": {
+        "package/lib/request.js": {
+          "beforeHash": "16e413665cfb5c5ea20472102123c6bfffa5eb8f1dce703a1b642569b9c78bf3",
+          "afterHash": "305c0d35daeb136d81e4713be48440be1fba1850a4f29e49bd313417912304ff"
+        }
+      },
+      "vulnerabilities": {
+        "GHSA-593f-38f6-jp5m": {
+          "cves": [
+            "CVE-2025-25200"
+          ],
+          "summary": "Inefficient Regular Expression Complexity in koa",
+          "severity": "CRITICAL",
+          "description": "### Summary\nKoa uses an evil regex to parse the `X-Forwarded-Proto` and `X-Forwarded-Host` HTTP headers. This can be exploited to carry out a Denial-of-Service attack.\n\n### PoC\n\nComing soon.\n\n### Impact\nThis is a Regex Denial-of-Service attack and causes memory exhaustion. The regex should be improved and empty values should not be allowed."
+        }
+      },
+      "description": "",
+      "license": "MIT",
+      "tier": "free"
+    }
+  }
+}
